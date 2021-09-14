@@ -1,14 +1,16 @@
-## Add a song
-* GET /api/songs/:songId
-* POST /api/songs
+## Songs
+* GET /api/songs (Get all songs)
+* GET /api/songs/:songId (Get specific song)
+* POST /api/songs (Add a song to database)
+* DELETE /api/songs/:songId
 
-## Create an album
-* GET /api/album/:albumId
-* POST /api/album
-
-## Add song to album
-
+## Album
+* GET /api/album/:albumId (Get specific album)
 * GET /api/album/:albumId/songs  (This will get all songs in an album)
+* POST /api/album (Create Album)
 * POST /api/album/:albumId/songs  (This will add a song to an album)
 * DELETE /api/album/:albumId/songs/:songId (This will delete a specific song from an album)
+
+
+
 
